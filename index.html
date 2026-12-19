@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Belt Unleashed · theboy181</title>
+<meta name="description" content="A fan project for the Master System classic. Discover the story behind the Windows playtest, explore Dragon Gate and see the Harbour in widescreen. Own ROM required.">
+<meta name="theme-color" content="#13162a">
+<meta property="og:title" content="Black Belt Unleashed">
+<meta property="og:description" content="A Master System fan project by theboy181. Try the first two stages in widescreen on Windows. Bring your own Western ROM.">
+<meta property="og:image" content="https://theboy181.github.io/black-belt-unleashed/media/01-dragon-gate.png">
+<link rel="icon" href="media/blackbelt.png">
+<style>
+@font-face{font-family:Russo;src:url('media/RussoOne.ttf')}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#0c0f20;--cream:#fff2d6;--gold:#ffce56;--red:#fc422a;--dim:#b8bfd5;--rule:#343951}
+body{margin:0;color:#f2efe9;background:#090c18;font:17px/1.56 system-ui,Segoe UI,sans-serif}
+body:before{content:"";position:fixed;inset:-18% 0 0;z-index:-1;background:linear-gradient(120deg,#0e1126e8,#110f23c9 42%,#080917f2),url(media/04-nightfall.png) center/cover;opacity:.7}
+a{color:var(--gold);text-underline-offset:3px}
+nav,main,footer{width:min(1140px,calc(100% - 56px));margin:auto}
+nav,nav>div,.tools,.flex,.sectionHead,footer{display:flex;align-items:center;gap:12px}
+nav,footer{justify-content:space-between}
+nav{padding:19px 0}
+nav img{width:35px;height:35px}
+small,.tag,button,.button,.meta,.eyebrow{font:14px/1.25 Russo,Arial,sans-serif;letter-spacing:.045em}
+small,.eyebrow{color:var(--dim)}
+button,.button{background:#282e48;color:var(--cream);cursor:pointer;border:0;border-radius:4px;padding:12px 16px;text-decoration:none;display:inline-block}
+.primary{background:var(--gold);color:#15162b}
+button:hover,.button:hover{background:#ffebbf;color:#111326}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.brand{font:19px Russo;color:var(--cream)}.brand small{font-size:12px;border-left:1px solid #575a71;padding-left:13px;letter-spacing:.09em}
+main{background:#13162a;box-shadow:0 16px 50px #0006;border-bottom:4px solid var(--red)}
+.hero{height:clamp(215px,24vw,305px);position:relative;overflow:hidden;border-bottom:4px solid var(--gold);background:#111324}
+.heroart{position:absolute;inset:0 0 0 21%;background:url('media/Direction.png') 5% top/auto 272% no-repeat;clip-path:polygon(10% 0,100% 0,100% 100%,0 100%)}
+.hero:after{position:absolute;content:"";inset:0;background:linear-gradient(106deg,#0a0d1f 0%,#12152b 33%,#ff482c 33.1%,#f53b26 34.2%,#ffcf58 34.25%,#ffcf58 34.6%,#1b142655 34.7%,transparent 55%),linear-gradient(transparent 66%,#090b1b92)}
+.intro{position:absolute;z-index:2;left:4.4%;top:50%;transform:translateY(-50%);width:35%}
+.intro img{width:100%;display:block;filter:drop-shadow(1px 4px 1px #070822);margin:4px 0 8px}
+.eyebrow{letter-spacing:.15em;font-size:13px;color:var(--gold)}
+.issue{display:inline-block;color:var(--ink);background:var(--gold);padding:7px 14px;transform:skewX(-12deg);font:15px Russo;letter-spacing:.13em}
+.meta{position:absolute;bottom:17px;right:24px;color:white;z-index:2;text-shadow:1px 2px 3px #000;letter-spacing:.13em;font-size:12px}
+.grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:5%;padding:40px 4.5% 46px}
+h1,h2,h3{font-family:Russo,Arial,sans-serif;color:var(--cream);font-weight:400;line-height:1.11;letter-spacing:-.018em}
+h1{font-size:clamp(34px,4.1vw,52px);margin:0 0 15px;text-wrap:balance}
+h2{font-size:26px;margin:34px 0 14px}
+h3{font-size:20px;margin:20px 0 9px}
+p{margin:0 0 17px}
+#story>p:first-of-type{font:italic 21px/1.35 Georgia,serif;color:var(--gold);margin-bottom:26px}
+#story>p:nth-of-type(2){font-size:20px;line-height:1.5;color:var(--cream);font-weight:600}
+#story strong{color:var(--cream)}
+.play{border-left:4px solid var(--red);background:#1e223a;padding:20px;margin:0 0 26px}
+.play h2{margin:0 0 10px;font-size:22px}
+.play p{font-size:15px;color:var(--dim);margin:5px 0}
+.shot{display:block;text-decoration:none;margin:0 0 20px}
+.shot img{width:100%;height:auto;display:block;box-shadow:0 4px 14px #0003}
+.shot:hover img{outline:2px solid var(--gold)}
+.shot span{font:14px Russo;letter-spacing:.06em;display:block;margin-top:10px;color:var(--cream)}
+.shot b{color:var(--gold);margin-right:12px}
+#install{color:var(--dim);font-size:16px}
+ol{padding-left:21px}
+li{padding:2px 0}
+li::marker{color:var(--gold);font-weight:700}
+footer{padding:22px 0 40px;color:var(--dim);font-size:14px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[hidden]{display:none!important}
+@media(max-width:860px){nav,main,footer{width:96%}.grid{grid-template-columns:1fr;gap:18px}.grid{padding-top:28px}aside{display:grid;grid-template-columns:1fr 1fr;gap:14px}.play{grid-column:1/-1;margin:0}.heroart{background-position:44% 0}.meta{font-size:10px}.eyebrow{font-size:11px}.brand small{display:none}}
+@media(max-width:610px){body{font-size:16px}nav,footer{flex-wrap:wrap;padding:12px 0}.brand small{display:block}.tools{gap:8px}.tools button,.tools .button{font-size:12px;padding:11px}.hero{height:174px}.heroart{background-position:40% 0}.hero:after{background:linear-gradient(108deg,#0c1026 20%,#0a0d1f80 42%,transparent 62%)}.intro{width:60%;top:64%}.issue{font-size:11px}.eyebrow,.meta{display:none}aside{display:block}.play{margin-bottom:15px}h1{font-size:34px}}
+@media(max-width:860px){.heroart{background-position:13% 0}.intro{width:38%}.issue{font-size:12px}}
+@media(max-width:610px){
+  .heroart{inset:0;clip-path:none;background-size:auto 214%;background-position:28% 0}
+  .hero:after{background:linear-gradient(5deg,#080b1fe8,transparent 54%)}
+  .intro{top:auto;bottom:1px;left:3%;transform:none;width:52%}
+  .intro img{margin:0}
+  .issue{font-size:13px;letter-spacing:.09em;padding:4px 8px;margin:0 0 5px 4px}
+  .issue span{display:none}
+}
+
+nav{flex-wrap:wrap}
+nav .button{font-size:14px}
+.play .download{margin:16px 0}
+.play .primary{width:100%;text-align:center}
+.tools{flex-wrap:wrap}
+#instructions{scroll-margin-top:24px}
+.shot img{aspect-ratio:16/9}
+@media(max-width:610px){nav .button{font-size:12px}.brand small{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="brand"><img src="media/blackbelt.png" alt="">theboy181 <small>WINDOWS DEMO</small></div>
+<div class="tools"><a href="#instructions">How to play</a><a class="button primary" href="https://github.com/theboy181/black-belt-unleashed/releases/latest/download/Black-Belt-Unleashed-Demo-Windows-x64.zip">Download demo ↓</a></div></nav>
+<main>
+<div id="preview">
+<header class="hero">
+  <div class="heroart"></div>
+  <div class="intro"><div class="eyebrow">A MASTER SYSTEM FAN PROJECT</div>
+  <img src="media/title-mark.png" alt="Black Belt">
+  <span class="issue">UNLEASHED<span> &nbsp; / &nbsp; PLAYTEST DEMO</span></span></div>
+  <div class="meta">WINDOWS 64-BIT &nbsp; / &nbsp; 1080P</div>
+</header>
+<div class="grid">
+<article>
+<div id="story">
+<h1>One of the best games you never played.</h1>
+<p><em>If you know, you know.</em></p>
+<p>My dad’s friend wanted to see how <em>Black Belt</em> ended. By the time I gave him his cartridge back, I could show him the ending. Then I showed him Stage 7.</p>
+<p>When I was a kid, I got a Sega Master System with two games included and a copy of <em>After Burner</em>. I know some of you love that game. I was so disappointed. It just wasn’t my thing.</p>
+<p>My dad had a friend who owned <em>Quartet</em> and <em>Black Belt</em>. I lent him <em>After Burner</em>. He lent me both of his games.</p>
+<p><strong>I still think I got the better deal.</strong></p>
+<p>Both games mean a lot to me, but <em>Black Belt</em> was the one I kept trying to figure out. I learned who to hit high, who to hit low, and when to wait for the other guy to make the first move. Somewhere along the way, I got pretty good at it.</p>
+<p>My dad’s friend had never beaten his own game. Seeing a kid get to the ending was one thing. Finding out there was a whole secret seventh stage after it? That blew his mind.</p>
+<h2>Remember the first time the screen zoomed in?</h2>
+<p>One minute you’re kicking your way through a crowd. Then the fighters fill the screen, it’s just you and Ryu, and suddenly that little bit of space between you matters a whole lot.</p>
+<p>When I think about the timing and spacing that made <em>Street Fighter II</em> so good years later, I think about that first fight with Ryu. <em>Black Belt</em> already had me thinking that way on the Master System. It came out in 1986.</p>
+<p>That’s why I’m giving this game the full fan remake I always thought it deserved. I want somebody picking it up for the first time to get to Ryu, lose a life, and think, “Okay. I know what I did wrong. Give me one more go.”</p>
+<h2>Play the first two stages</h2>
+<p><strong>Black Belt Unleashed</strong> is my unofficial fan project. This Windows playtest takes you through Dragon Gate, the fight with Ryu and the Harbour. It ends at Hawk’s rooftop, just before the second boss fight.</p>
+<p>Hit <strong>F1</strong> or <strong>LB</strong> in the middle of a fight to switch between the original Master System presentation and the new widescreen artwork, layered backgrounds and rearranged music. Switch back whenever you like. You’ll still be in the same fight.</p>
+<p><strong>You’ll need your own Western Black Belt ROM.</strong> No ROM is included. The demo runs at 1080p and supports keyboard and controller.</p>
+<h2>Tell me where you lost your first life.</h2>
+<p>If you grew up with this one, I’d love to hear how you found it. If you’ve never played it, tell me what made you want another go, or what got in the way.</p>
+<p>You can <a href="https://linktr.ee/theboy181">follow the project, support the work or keep an eye out for full-game playtests</a>. Feedback is a big help, too.</p>
+<p>Thanks for giving an old favourite of mine a shot.</p>
+<p>— <strong>theboy181</strong></p>
+<p><em>This independent fan project is unaffiliated with Sega.</em></p>
+</div>
+<h2 id="instructions">Install instructions</h2>
+<div id="install">
+<ol>
+<li>Extract the entire ZIP to a writable folder on a 64-bit Windows PC.</li>
+<li>Run <strong>Black Belt Unleashed Demo.exe</strong>. Python is included.</li>
+<li>When prompted, select your own Western <em>Black Belt</em> cartridge dump or a ZIP containing it. The launcher checks CRC32 <strong>DA3A2F57</strong> and saves a verified copy in the roms folder. Keep your played copy private.</li>
+</ol>
+<p>Move and jump with the arrow keys. Punch and kick with Z and X, or A and B on a controller. Press Esc or Start to pause, F11 for fullscreen, and F1 or LB to switch presentation.</p>
+</div>
+</article>
+<aside>
+<div class="play"><h2>Black Belt Unleashed</h2><p><strong>Windows demo</strong> &nbsp;·&nbsp; Single player</p><p>Windows x64 · 1080p · 160 MiB</p><p>Requires your own Western <em>Black Belt</em> ROM.</p><p class="download"><a class="button primary" href="https://github.com/theboy181/black-belt-unleashed/releases/latest/download/Black-Belt-Unleashed-Demo-Windows-x64.zip">Download demo ↓</a></p><p>By theboy181 &nbsp; / &nbsp; In development</p></div>
+<a class="shot" rel="noopener" href="media/01-dragon-gate.png" target="_blank"><img loading="lazy" width="1920" height="1080" alt="Riki lands a kick at sunset in Dragon Gate" src="media/01-dragon-gate.png"><span><b>01</b>DRAGON GATE</span></a>
+<a class="shot" rel="noopener" href="media/02-ryu.png" target="_blank"><img loading="lazy" width="1920" height="1080" alt="Riki and Ryu in a close-range duel" src="media/02-ryu.png"><span><b>02</b>RYU</span></a>
+<a class="shot" rel="noopener" href="media/03-harbour.png" target="_blank"><img loading="lazy" width="1920" height="1080" alt="Riki fights by the water in the Harbour" src="media/03-harbour.png"><span><b>03</b>THE HARBOUR</span></a>
+<a class="shot" rel="noopener" href="media/04-nightfall.png" target="_blank"><img loading="lazy" width="1920" height="1080" alt="Night falls across the wet Harbour" src="media/04-nightfall.png"><span><b>04</b>NIGHTFALL</span></a>
+</aside>
+</div>
+</div>
+</main>
+<footer><span>Black Belt Unleashed &nbsp;·&nbsp; theboy181</span><a href="media/OFL.txt">Russo One font license</a></footer>
+</body>
+</html>
