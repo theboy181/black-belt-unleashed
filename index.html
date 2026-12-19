@@ -38,6 +38,10 @@ main{background:#13162a;box-shadow:0 16px 50px #0006;border-bottom:4px solid var
 .eyebrow{letter-spacing:.15em;font-size:13px;color:var(--gold)}
 .issue{display:inline-block;color:var(--ink);background:var(--gold);padding:7px 14px;transform:skewX(-12deg);font:15px Russo;letter-spacing:.13em}
 .meta{position:absolute;bottom:17px;right:24px;color:white;z-index:2;text-shadow:1px 2px 3px #000;letter-spacing:.13em;font-size:12px}
+.update{display:flex;align-items:center;gap:22px;padding:17px 4.5%;background:#1e233e;border-bottom:1px solid #353b56}
+.update strong{color:var(--gold);font:16px Russo;letter-spacing:.07em;white-space:nowrap}
+.update p{margin:0;font-size:16px;line-height:1.5}
+@media(max-width:650px){.update{display:block}.update p{margin-top:6px;font-size:15px}}
 .grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:5%;padding:40px 4.5% 46px}
 h1,h2,h3{font-family:Russo,Arial,sans-serif;color:var(--cream);font-weight:400;line-height:1.11;letter-spacing:-.018em}
 h1{font-size:clamp(34px,4.1vw,52px);margin:0 0 15px;text-wrap:balance}
@@ -99,8 +103,8 @@ nav .button{font-size:14px}
 </style>
 </head>
 <body>
-<nav><div class="brand"><img src="media/blackbelt.png" alt="">theboy181 <small>WINDOWS DEMO</small></div>
-<div class="tools"><a href="#instructions">How to play</a><a class="button primary" href="https://github.com/theboy181/black-belt-unleashed/releases/latest/download/Black-Belt-Unleashed-Demo-Windows-x64.zip">Download demo ↓</a></div></nav>
+<nav><div class="brand"><img src="media/blackbelt.png" alt="">theboy181 <small>WINDOWS DEMO 1.1</small></div>
+<div class="tools"><a href="#instructions">How to play</a><a class="button primary" href="https://github.com/theboy181/black-belt-unleashed/releases/latest/download/Black-Belt-Unleashed-Demo-Windows-x64.zip">Download demo 1.1 ↓</a></div></nav>
 <main>
 <div id="preview">
 <header class="hero">
@@ -110,6 +114,10 @@ nav .button{font-size:14px}
   <span class="issue">UNLEASHED<span> &nbsp; / &nbsp; PLAYTEST DEMO</span></span></div>
   <div class="meta">WINDOWS 64-BIT &nbsp; / &nbsp; 1080P</div>
 </header>
+<div class="update">
+  <strong>DEMO 1.1</strong>
+  <p>Hit a shader error on AMD? Grab the new build. It fixes the startup crash, shows loading progress and adds a <a href="#manual">Field Manual</a> with five in-game demonstrations.</p>
+</div>
 <div class="grid">
 <article>
 <div id="story">
@@ -142,16 +150,19 @@ nav .button{font-size:14px}
 <li>Extract the entire ZIP to a writable folder on a 64-bit Windows PC.</li>
 <li>Run <strong>Black Belt Unleashed Demo.exe</strong>. Python is included.</li>
 <li>When prompted, select your own Western <em>Black Belt</em> cartridge dump or a ZIP containing it. The launcher checks CRC32 <strong>DA3A2F57</strong> and saves a verified copy in the roms folder. Keep your played copy private.</li>
+<li>Select <strong>Start Game</strong>. On your first visit, choose <strong>Show Me</strong> to see the controls or <strong>Skip Guide</strong> to go straight to the title. Select <strong>Play Demo</strong> to start.</li>
 </ol>
+<p>Missed the guide? Choose <strong>Manual</strong> at the title or press <strong>H</strong> or <strong>View</strong>. Watch the pad light up as Riki punches, kicks, high jumps, catches items and counters Ryu. Pause with Space or controller X to study the Sense signals.</p>
 <p>Move and jump with the arrow keys. Punch and kick with Z and X, or A and B on a controller. Press Esc or Start to pause, F11 for fullscreen, and F1 or LB to switch presentation.</p>
 </div>
 </article>
 <aside>
-<div class="play"><h2>Black Belt Unleashed</h2><p><strong>Windows demo</strong> &nbsp;·&nbsp; Single player</p><p>Windows x64 · 1080p · 160 MiB</p><p>Requires your own Western <em>Black Belt</em> ROM.</p><p class="download"><a class="button primary" href="https://github.com/theboy181/black-belt-unleashed/releases/latest/download/Black-Belt-Unleashed-Demo-Windows-x64.zip">Download demo ↓</a></p><p>By theboy181 &nbsp; / &nbsp; In development</p></div>
+<div class="play"><h2>Black Belt Unleashed</h2><p><strong>Windows demo</strong> &nbsp;·&nbsp; Single player</p><p>Windows x64 · 1080p · 160 MiB</p><p>Requires your own Western <em>Black Belt</em> ROM.</p><p class="download"><a class="button primary" href="https://github.com/theboy181/black-belt-unleashed/releases/latest/download/Black-Belt-Unleashed-Demo-Windows-x64.zip">Download demo 1.1 ↓</a></p><p>By theboy181 &nbsp; / &nbsp; In development</p></div>
 <a class="shot" rel="noopener" href="media/01-dragon-gate.png" target="_blank"><img loading="lazy" width="1920" height="1080" alt="Riki lands a kick at sunset in Dragon Gate" src="media/01-dragon-gate.png"><span><b>01</b>DRAGON GATE</span></a>
 <a class="shot" rel="noopener" href="media/02-ryu.png" target="_blank"><img loading="lazy" width="1920" height="1080" alt="Riki and Ryu in a close-range duel" src="media/02-ryu.png"><span><b>02</b>RYU</span></a>
 <a class="shot" rel="noopener" href="media/03-harbour.png" target="_blank"><img loading="lazy" width="1920" height="1080" alt="Riki fights by the water in the Harbour" src="media/03-harbour.png"><span><b>03</b>THE HARBOUR</span></a>
 <a class="shot" rel="noopener" href="media/04-nightfall.png" target="_blank"><img loading="lazy" width="1920" height="1080" alt="Night falls across the wet Harbour" src="media/04-nightfall.png"><span><b>04</b>NIGHTFALL</span></a>
+<a class="shot" rel="noopener" id="manual" href="media/05-field-manual.png" target="_blank"><img loading="lazy" width="1920" height="1080" alt="The in-game Field Manual maps a two-button control pad to keyboard and gamepad controls" src="media/05-field-manual.png"><span><b>05</b>FIELD MANUAL</span></a>
 </aside>
 </div>
 </div>
